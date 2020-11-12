@@ -1,0 +1,2 @@
+![](https://lh3.googleusercontent.com/pw/ACtC-3dG6ks9e_8AKP3F4Oq0GZE7eJSrl2egvkUbr9MWnFQ1VvM-n9l1KoBIH8evY8KXGvtqgUeOi97njKH4umTBDbQIhQy_xGNLEi3s4KTq-l_5YhVETRAnDgru4TUMDwIt-I0O7OSZScL4dx3w1aZx6OZ1=w2007-h1338-no?authuser=0)
+If user choose new account the next page will be about create new account if she/he choose log in it will to log in page
