@@ -1,0 +1,3 @@
+This interface appears when it is time to take the drug, to alert the user to the time
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/191013413@N07/50595616007/in/dateposted-public/" title="interface 2"><img src="https://live.staticflickr.com/65535/50595616007_1b14bde79f.jpg" width="500" height="281" alt="interface 2"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
