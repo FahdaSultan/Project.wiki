@@ -1,0 +1,3 @@
+Through this interface, the user can add the drug he wants and delete the drug he does not want
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/191013413@N07/50595468556/in/dateposted-public/" title="interface 1"><img src="https://live.staticflickr.com/65535/50595468556_b96073d407.jpg" width="500" height="281" alt="interface 1"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
